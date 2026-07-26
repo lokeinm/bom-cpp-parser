@@ -1,0 +1,10 @@
+/build/
+/cmake-build-*/
+
+# macOS / IDE
+.DS_Store
+.vs/
+.idea/
+*.o
+*.obj
+compile_commands.json

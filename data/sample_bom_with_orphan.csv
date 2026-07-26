@@ -1,0 +1,4 @@
+part_id,parent_id,description,quantity
+ASM-100,,Gearbox Assembly,1
+MFG-201,ASM-100,Housing,1
+PUR-999,MFG-999,Mystery Bolt,4

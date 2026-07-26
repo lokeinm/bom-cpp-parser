@@ -1,0 +1,10 @@
+part_id,parent_id,description,quantity
+ASM-100,,Gearbox Assembly,2
+MFG-201,ASM-100,Housing,1
+MFG-202,ASM-100,Output Shaft,1
+PUR-301,MFG-201,M6 Bolt,4
+PUR-302,MFG-201,O-Ring Seal,1
+PUR-303,MFG-202,Bearing,2
+ASM-110,,Control Panel Assembly,1
+PUR-310,ASM-110,LED Indicator,3
+PUR-311,ASM-110,Push Button,5
